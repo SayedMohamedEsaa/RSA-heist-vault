@@ -3,7 +3,7 @@
 > **Protect. Verify. Investigate.**  
 > A pure-Python cryptographic evidence vault and ethical-hacking exploit lab built from first principles for a **Number Theory & Cryptography** course.
 
-🌐 **Live Interactive App:** [Launch Digital Evidence Vault](https://YOUR-APP-NAME.streamlit.app)
+🌐 **Live Interactive App:** [Launch Digital Evidence Vault](https://rsa-heist-vault-nerzgqqteccqvumfgmxub3.streamlit.app/)
 
 ---
 
@@ -27,6 +27,7 @@ After building the secure vault, the project shifts perspective to **ethical hac
    - Fast Square-and-Multiply Modular Exponentiation (`mod_pow`)
    - Probabilistic Miller-Rabin Primality Testing (`is_probable_prime`) & Cryptographic Prime Generation
 2. **Interactive Web Frontend (`app.py`):**
+   - Live Hosted App: https://rsa-heist-vault-nerzgqqteccqvumfgmxub3.streamlit.app/
    - Seal & sign confidential text notes or uploaded files (TXT, PDF, PNG, CSV, ZIP, etc.).
    - Verify signatures, inspect tamper detection alerts, and download decrypted files.
    - Live CRT vs. Standard RSA decryption speed benchmark.
